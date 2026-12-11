@@ -1,0 +1,45 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Drop a .mkv file on the menu bar icon
+        2. Format: MP3
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File type
+      description: The video's format and, if you know it, its audio codec (for example "MKV, Opus audio").
+  - type: input
+    id: peel-version
+    attributes:
+      label: Peel version
+      description: Shown in Finder under Peel.app → Get Info.
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: macOS 26.1, Apple silicon
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Any error message shown by Peel. Remove personal file names if you like.
